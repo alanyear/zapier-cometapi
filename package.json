@@ -1,0 +1,12 @@
+﻿{
+    "name":  "CometAPI",
+    "version":  "1.1.0",
+    "description":  "CometAPI integration for Zapier",
+    "main":  "index.js",
+    "dependencies":  {
+                         "zapier-platform-core":  "17.6.0"
+                     },
+    "devDependencies":  {
+                            "zapier-platform-cli":  "17.6.0"
+                        }
+}

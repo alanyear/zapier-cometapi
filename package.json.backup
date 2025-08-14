@@ -1,0 +1,17 @@
+﻿{
+  "name": "cometapi-zapier",
+  "version": "1.0.1",
+  "description": "CometAPI integration for Zapier",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "zapier-platform-core": "^15.0.0"
+  },
+  "devDependencies": {
+    "zapier-platform-cli": "^15.0.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
